@@ -1,0 +1,22 @@
+# Dataset downloaded by the script
+dados/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Trained models
+*.pt
+*.pth
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
