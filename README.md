@@ -21,7 +21,7 @@ The dataset is downloaded automatically into the `dados/` folder on the first ru
 ```bash
 git clone https://github.com/rodrigoroelsonDev/Fashion-MNIST-CNN-classification.git
 cd Fashion-MNIST-CNN-classification
-pip install torch torchvision
+pip install -r requirements.txt
 ```
 
 ## Usage
@@ -40,6 +40,18 @@ The script uses a GPU (CUDA) if available, otherwise the CPU.
 | Epochs        | 3     |
 | Learning rate | 0.001 |
 | Random seed   | 43    |
+
+## Results
+
+Average training loss per epoch:
+
+| Epoch | Average loss |
+|-------|--------------|
+| 1     | 0.50         |
+| 2     | 0.29         |
+| 3     | 0.24         |
+
+**Test accuracy: 90.42%**
 
 ## Author
 
